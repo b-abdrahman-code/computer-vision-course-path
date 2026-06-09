@@ -10,3 +10,5 @@
 # Allow notebooks and markdown
 !*.ipynb
 !*.md
+!*.py
+
