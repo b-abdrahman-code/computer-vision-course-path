@@ -1,0 +1,12 @@
+
+*
+
+# Allow directories
+!*/
+
+# Allow gitignore
+!.gitignore
+
+# Allow notebooks and markdown
+!*.ipynb
+!*.md
